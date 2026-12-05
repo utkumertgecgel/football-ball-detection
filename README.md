@@ -1,6 +1,6 @@
 # Futbol Topu & Oyuncu Tespiti — YOLOv8 ile
 
-Proje aktif geliştirme aşamasındadır.............................................
+Proje aktif geliştirme aşamasındadır....................................
 
 ---
 ## 🎯 Proje Nedir?
