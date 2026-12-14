@@ -15,7 +15,7 @@ Temel amaç: Ham video → Nesne konumu verisi üretmek. Bu konum verisi üzerin
 
 ---
 
-## 🛠️ Kullanılan Teknolojiler
+##  Kullanılan Teknolojiler
 
 | Teknoloji | Amaç |
 |-----------|------|
@@ -26,7 +26,7 @@ Temel amaç: Ham video → Nesne konumu verisi üretmek. Bu konum verisi üzerin
 
 ---
 
-## ⚙️ Kurulum
+##  Kurulum
 
 ### Gereksinimler
 - Python 3.10+
@@ -61,7 +61,7 @@ pip install ultralytics opencv-python matplotlib
 
 ---
 
-## 🚀 Kullanım
+##  Kullanım
 
 ### Resim Üzerinde Test
 
@@ -85,7 +85,7 @@ python detect.py
 
 ---
 
-## 📁 DosyaYapısı
+##  DosyaYapısı
 
 ```
 football-ball-detection/
@@ -101,7 +101,7 @@ football-ball-detection/
 
 ---
 
-## 🔍 Nasıl Çalışır?
+##  Nasıl Çalışır?
 
 ```
 Giriş Videosu
@@ -122,7 +122,7 @@ YOLO (You Only Look Once), görüntüyü bir grid'e böler ve her hücre için n
 
 ---
 
-## 📊 Mevcut Durum & Bilinen Eksikler
+##  Mevcut Durum & Bilinen Eksikler
 
 - [x] Temel oyuncu tespiti
 - [x] Top tespiti (kısmi — küçük ve hızlı toplarda kayıp yaşanabilir)
@@ -136,7 +136,7 @@ YOLO (You Only Look Once), görüntüyü bir grid'e böler ve her hücre için n
 
 ---
 
-## 🗺️ Yol Haritası
+##  Yol Haritası
 
 Gelecek güncellemeler:
 
